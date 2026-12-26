@@ -1,5 +1,5 @@
 /* 第二次打开直接用本机缓存;页面后台更新 */
-const C='nyc',V='bec12406';
+const C='nyc',V='347ddb8b';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;

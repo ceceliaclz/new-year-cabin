@@ -1,5 +1,5 @@
 /* 文件直接用本机缓存;首页先等 1.2 秒拿新的,拿不到就用缓存,断网也能开 */
-const C='nyc',V='a68f1862';
+const C='nyc',V='732a0883';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;
